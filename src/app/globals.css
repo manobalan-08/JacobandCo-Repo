@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background: linear-gradient(180deg, #0B0B0F 0%, #0D1A2B 100%);
+    color: white;
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+  }
+}
