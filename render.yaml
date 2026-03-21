@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: jacobandco-luxury
+    env: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: out
+    # If using custom domains or headers, add them here
+    # routes:
+    #   - type: rewrite
+    #     source: /(.*)
+    #     destination: /index.html
