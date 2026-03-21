@@ -29,7 +29,9 @@ export default function CustomCursor() {
         window.getComputedStyle(target).cursor === "pointer" || 
         target.tagName.toLowerCase() === "button" || 
         target.tagName.toLowerCase() === "a" ||
-        target.closest('.text-content');
+        target.closest('.text-content') ||
+        target.closest('.glass') ||
+        target.classList.contains('gold-text');
       
       setIsHovering(!!isClickable);
     };

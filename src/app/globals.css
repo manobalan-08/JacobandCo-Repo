@@ -1,11 +1,59 @@
 @import "tailwindcss";
 
-@layer base {
-  body {
-    background: linear-gradient(180deg, #0B0B0F 0%, #0D1A2B 100%);
-    color: white;
-    min-height: 100vh;
-    margin: 0;
-    overflow-x: hidden;
-  }
+@theme {
+  --color-jacob-gold: #D4AF37;
+  --color-jacob-silver: #E5E5E5;
+  --color-jacob-black: #0A0A0A;
+}
+
+:root {
+  --background: #000000;
+  --foreground: #ffffff;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+body {
+  background: linear-gradient(180deg, #0B0B0F 0%, #000000 100%);
+  color: white;
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Glassmorphism effect */
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Luxury text gradient */
+.gold-text {
+  background: linear-gradient(135deg, #D4AF37 0%, #F8E28F 50%, #B69119 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
